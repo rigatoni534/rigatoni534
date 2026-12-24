@@ -1,2 +1,1 @@
-> [!NOTE]
-> If you truly wanna know more info about me, go to [My GitHub Pages](https://rigatoni534.github.io/).
+I make Android apps and develop an operating system miloOS, which is based off of unoKernel and runs miloExperienceDE. It supports x86_64, ARM64, and ARM32.
